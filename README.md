@@ -2,9 +2,9 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EAF6FF,45:D9EEFF,100:BFDBFE&height=200&section=header&text=sunavien&fontSize=56&fontColor=163B63&animation=fadeIn&fontAlignY=38"/>
 
-<a href="https://arrebol.cn"><img src="https://img.shields.io/badge/Website-arrebol.cn-2563EB?style=for-the-badge&logo=Hugo&logoColor=white"></a>
+<a href="https://arrebol.cn"><img src="https://img.shields.io/badge/Website-arrebol.cn-2563EB?style=for-the-badge&logo=Hugo&logoColor=white&v=20261127"></a>
 <a href="mailto:weiki808@163.com"><img src="https://img.shields.io/badge/Email-contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://github.com/sunavien?tab=followers"><img src="https://img.shields.io/github/followers/sunavien?style=for-the-badge&logo=github&logoColor=white&label=Follow&color=2563EB"></a>
+<a href="https://github.com/sunavien?tab=followers"><img src="https://img.shields.io/github/followers/sunavien?style=for-the-badge&logo=github&logoColor=white&label=Follow&color=2563EB&v=20261127"></a>
 
 <br><br>
 
@@ -63,7 +63,7 @@ From retrieval and protocols to data boundaries, recovery, and developer tooling
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Languages%20%2F%20语言-64748B?style=flat-square">
+<strong>Languages / 语言</strong><br><br>
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -105,7 +105,7 @@ From retrieval and protocols to data boundaries, recovery, and developer tooling
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-3B82F6?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-3B82F6?style=flat-square)
 ![LiteLLM](https://img.shields.io/badge/LiteLLM-2D3748?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
