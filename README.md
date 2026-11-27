@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EAF6FF,45:D9EEFF,100:BFDBFE&height=200&section=header&text=sunavien&fontSize=56&fontColor=163B63&animation=fadeIn&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EAF6FF,45:D9EEFF,100:BFDBFE&height=200&section=header&text=sunerien&fontSize=56&fontColor=163B63&animation=fadeIn&fontAlignY=38"/>
 
 <a href="https://arrebol.cn"><img src="https://img.shields.io/badge/Website-arrebol.cn-2563EB?style=for-the-badge&logo=Hugo&logoColor=white&v=20261127"></a>
 <a href="mailto:weiki808@163.com"><img src="https://img.shields.io/badge/Email-contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://github.com/sunavien?tab=followers"><img src="https://img.shields.io/github/followers/sunavien?style=for-the-badge&logo=github&logoColor=white&label=Follow&color=2563EB&v=20261127"></a>
+<a href="https://github.com/sunerien?tab=followers"><img src="https://img.shields.io/github/followers/sunerien?style=for-the-badge&logo=github&logoColor=white&label=Follow&color=2563EB&v=20261127"></a>
 
 <br><br>
 
@@ -16,7 +16,7 @@
 
 ## 👋 About Me · 关于我
 
-你好，我是 **sunavien**，专注于 **AI Agent 基础设施、可靠软件与开发者体验**。
+你好，我是 **sunerien**，专注于 **AI Agent 基础设施、可靠软件与开发者体验**。
 
 我关注复杂系统如何变得可理解、可验证、可持续：让 Agent 在长周期任务中拥有可追溯的记忆，让线上故障沿着发布、告警与运行证据逐步还原，也让想法通过清晰的内容工作流和扎实的软件工程转化为真正可用的工具。
 
@@ -41,7 +41,7 @@ From retrieval and protocols to data boundaries, recovery, and developer tooling
 - **Reliability** —— 发布、告警与运行证据的关联及可追溯诊断<br>Evidence-linked incident diagnosis across releases, alerts, and runtime signals
 - **Agent UX** —— 有边界、可审计、可组合的工具与工作流<br>Bounded, auditable, composable tools and workflows
 
-<img alt="" width="430" height="1" src="https://raw.githubusercontent.com/sunavien/sunavien/main/assets/spacer.png">
+<img alt="" width="430" height="1" src="https://raw.githubusercontent.com/sunerien/sunerien/main/assets/spacer.png">
 
 </td>
 <td valign="top" width="50%">
@@ -53,7 +53,7 @@ From retrieval and protocols to data boundaries, recovery, and developer tooling
 - 优先选择可复现、可观测、可恢复的实现<br>Favor reproducible, observable, and recoverable implementations
 - 设计文档先行，测试与实现同行，自动化服务于真实工作流<br>Design in the open; let tests evolve alongside implementation
 
-<img alt="" width="430" height="1" src="https://raw.githubusercontent.com/sunavien/sunavien/main/assets/spacer.png">
+<img alt="" width="430" height="1" src="https://raw.githubusercontent.com/sunerien/sunerien/main/assets/spacer.png">
 
 </td>
 </tr>
@@ -130,18 +130,18 @@ From retrieval and protocols to data boundaries, recovery, and developer tooling
 
 <div align="center">
 
-<a href="https://github.com/sunavien">
-  <img width="100%" src="https://ghchart.rshah.org/60A5FA/sunavien?v=20261127" alt="contribution chart"/>
+<a href="https://github.com/sunerien">
+  <img width="100%" src="https://ghchart.rshah.org/60A5FA/sunerien?v=20261127" alt="contribution chart"/>
 </a>
 
 <br>
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sunavien&theme=github&hide_logo=true&bg_color=FFFFFF&border_color=BFDBFE&title_color=2563EB&text_color=475569&icon_color=60A5FA&v=20261127" alt="GitHub statistics">
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sunavien&theme=github&bg_color=FFFFFF&border_color=BFDBFE&title_color=2563EB&text_color=475569&chart_color=60A5FA&v=20261127" alt="Most used languages">
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sunerien&theme=github&hide_logo=true&bg_color=FFFFFF&border_color=BFDBFE&title_color=2563EB&text_color=475569&icon_color=60A5FA&v=20261127" alt="GitHub statistics">
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sunerien&theme=github&bg_color=FFFFFF&border_color=BFDBFE&title_color=2563EB&text_color=475569&chart_color=60A5FA&v=20261127" alt="Most used languages">
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=sunavien&hide_border=true&background=FFFFFF&stroke=BFDBFE&ring=60A5FA&fire=FB923C&currStreakLabel=2563EB&sideLabels=64748B&currStreakNum=1E293B&sideNums=1E293B&dates=94A3B8&v=20261127" alt="GitHub contribution streak">
+<img src="https://streak-stats.demolab.com?user=sunerien&hide_border=true&background=FFFFFF&stroke=BFDBFE&ring=60A5FA&fire=FB923C&currStreakLabel=2563EB&sideLabels=64748B&currStreakNum=1E293B&sideNums=1E293B&dates=94A3B8&v=20261127" alt="GitHub contribution streak">
 
 </div>
 
@@ -150,17 +150,17 @@ From retrieval and protocols to data boundaries, recovery, and developer tooling
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunavien/sunavien/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sunavien/sunavien/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/sunavien/sunavien/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunerien/sunerien/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sunerien/sunerien/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/sunerien/sunerien/output/github-contribution-grid-snake.svg">
 </picture>
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=sunavien&style=for-the-badge&color=3B82F6" alt="profile views">
+<img src="https://komarev.com/ghpvc/?username=sunerien&style=for-the-badge&color=3B82F6" alt="profile views">
 
-**⭐ 如果你也关注 Agent、MCP 与可靠开发者工具，欢迎 [Follow](https://github.com/sunavien) 交流。**
+**⭐ 如果你也关注 Agent、MCP 与可靠开发者工具，欢迎 [Follow](https://github.com/sunerien) 交流。**
 
-**⭐ Building with agents, memory, and reliable tools? [Follow me](https://github.com/sunavien) and let's connect.**
+**⭐ Building with agents, memory, and reliable tools? [Follow me](https://github.com/sunerien) and let's connect.**
 
 </div>
