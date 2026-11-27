@@ -18,13 +18,13 @@
 
 你好，我是 **sunavien**，专注于 **AI Agent 基础设施、可靠软件与开发者体验**。
 
-我关注复杂系统如何变得可理解、可验证、可持续：让 Agent 在长周期任务中拥有可追溯的记忆，让线上故障沿着发布、告警与运行证据逐步还原，也让想法通过清晰的内容工作流和代码创作转化为真正可用的工具。
+我关注复杂系统如何变得可理解、可验证、可持续：让 Agent 在长周期任务中拥有可追溯的记忆，让线上故障沿着发布、告警与运行证据逐步还原，也让想法通过清晰的内容工作流和扎实的软件工程转化为真正可用的工具。
 
-从检索与协议，到数据边界、失败恢复，再到音乐驱动的确定性影像，我喜欢把开放式问题收敛成有明确契约、能够验证、值得长期维护的工程系统。**代码负责实现，文档负责让设计、边界与取舍可以被理解。**
+从检索与协议，到数据边界、失败恢复与开发者工具，我喜欢把开放式问题收敛成有明确契约、能够验证、值得长期维护的工程系统。**代码负责实现，文档负责让设计、边界与取舍可以被理解。**
 
-I build **AI agent infrastructure, reliable software, and thoughtful developer experiences**. My work explores long-running agent memory, evidence-led incident diagnosis, and creative tools that turn ideas into reproducible systems.
+I build **AI agent infrastructure, reliable software, and thoughtful developer experiences**. My work explores long-running agent memory, evidence-led incident diagnosis, and developer tools that turn ideas into dependable, maintainable systems.
 
-From retrieval and protocols to data boundaries, recovery, and music-driven visuals, I enjoy turning open-ended problems into software with clear contracts, verifiable behavior, and durable documentation.
+From retrieval and protocols to data boundaries, recovery, and developer tooling, I enjoy turning open-ended problems into software with clear contracts, verifiable behavior, and durable documentation.
 
 > *"Good tools should be boring in the best way — predictable, composable, and trustworthy."*
 >
@@ -40,7 +40,6 @@ From retrieval and protocols to data boundaries, recovery, and music-driven visu
 - **Memory** —— 长期记忆、实体与时间感知检索、上下文预算<br>Long-term memory, entity- and time-aware retrieval, context budgets
 - **Reliability** —— 发布、告警与运行证据的关联及可追溯诊断<br>Evidence-linked incident diagnosis across releases, alerts, and runtime signals
 - **Agent UX** —— 有边界、可审计、可组合的工具与工作流<br>Bounded, auditable, composable tools and workflows
-- **Creative Computing** —— 音乐节奏、代码画面与可复现的媒体生成<br>Music-reactive visuals and reproducible media generation
 
 <img alt="" width="430" height="1" src="https://raw.githubusercontent.com/sunavien/sunavien/main/assets/spacer.png">
 
@@ -123,9 +122,6 @@ From retrieval and protocols to data boundaries, recovery, and music-driven visu
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Pandoc](https://img.shields.io/badge/Pandoc-386CB0?style=flat-square&logo=pandoc&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-![Canvas API](https://img.shields.io/badge/Canvas%20API-1473E6?style=flat-square&logo=html5&logoColor=white)
-
 </div>
 
 ---
