@@ -63,7 +63,7 @@ From retrieval and protocols to data boundaries, recovery, and developer tooling
 
 <div align="center">
 
-<strong>Languages / 语言</strong><br><br>
+<img src="https://img.shields.io/badge/Languages%20%2F%20%E8%AF%AD%E8%A8%80-64748B?style=flat-square&v=20261127" alt="Languages / 语言">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
