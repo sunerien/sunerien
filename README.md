@@ -2,8 +2,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EAF6FF,45:D9EEFF,100:BFDBFE&height=200&section=header&text=sunerien&fontSize=56&fontColor=163B63&animation=fadeIn&fontAlignY=38"/>
 
-<a href="https://arrebol.cn"><img src="https://img.shields.io/badge/Website-arrebol.cn-2563EB?style=for-the-badge&logo=Hugo&logoColor=white&v=20261127"></a>
-<a href="mailto:weiki808@163.com"><img src="https://img.shields.io/badge/Email-contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://sunerien.com"><img src="https://img.shields.io/badge/Website-sunerien.com-2563EB?style=for-the-badge&logo=Hugo&logoColor=white&v=20261127"></a>
+<a href="mailto:sunerien@163.com"><img src="https://img.shields.io/badge/Email-contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://github.com/sunerien?tab=followers"><img src="https://img.shields.io/github/followers/sunerien?style=for-the-badge&logo=github&logoColor=white&label=Follow&color=2563EB&v=20261127"></a>
 
 <br><br>
