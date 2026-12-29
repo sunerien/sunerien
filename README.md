@@ -16,42 +16,46 @@
 
 ## 👋 About Me · 关于我
 
-你好，我是 **sunerien**，专注于 **AI Agent 基础设施、可靠软件与开发者体验**。
+你好，我是 **sunerien**。我在做 **AI Agent 基础设施和开发者工具**。我希望工具给出答案时，也能告诉我依据在哪里。
 
-我关注复杂系统如何变得可理解、可验证、可持续：让 Agent 在长周期任务中拥有可追溯的记忆，让线上故障沿着发布、告警与运行证据逐步还原，也让想法通过清晰的内容工作流和扎实的软件工程转化为真正可用的工具。
+比如，团队从 SQLite 换到 PostgreSQL 后，我希望下次打开新会话时，编程助手既知道现在该用哪个数据库，也能找到当初做决定的那段讨论。这是我做 [**Mnemic**](https://github.com/sunerien/mnemic) 的出发点。
 
-从检索与协议，到数据边界、失败恢复与开发者工具，我喜欢把开放式问题收敛成有明确契约、能够验证、值得长期维护的工程系统。**代码负责实现，文档负责让设计、边界与取舍可以被理解。**
+版本刚上线，告警就响了，真是这次改动引起的吗？[**Relythra**](https://github.com/sunerien/relythra) 把实际部署、代码变更、告警、指标和日志放在同一条时间线上，让值班的人能逐一核对每个推测背后的证据。
 
-I build **AI agent infrastructure, reliable software, and thoughtful developer experiences**. My work explores long-running agent memory, evidence-led incident diagnosis, and developer tools that turn ideas into dependable, maintainable systems.
+Hi, I’m **sunerien**. I build **AI agent infrastructure and developer tools**. I like being able to ask a tool, “How do you know?” and follow the answer back to its source.
 
-From retrieval and protocols to data boundaries, recovery, and developer tooling, I enjoy turning open-ended problems into software with clear contracts, verifiable behavior, and durable documentation.
+If a team switches from SQLite to PostgreSQL, a coding agent should know about the change even in a fresh chat. I built [**Mnemic**](https://github.com/sunerien/mnemic) to help agents recall the latest decision and show you the conversation where it changed.
 
-> *"Good tools should be boring in the best way — predictable, composable, and trustworthy."*
->
-> 好的工具应以最体面的方式「无感」：可预期、可组合、可信赖。
+When an alert fires right after a deployment, did the release cause it? [**Relythra**](https://github.com/sunerien/relythra) puts deployments, code changes, alerts, metrics, and logs on one timeline so you can check the evidence behind each possible cause.
 
 <table width="100%">
 <tr>
 <td valign="top" width="50%">
 
-### 🧭 正在探索 · Exploring
+### 🧭 本地 AI 与智能体 · Local AI & Agents
 
-- **MCP** —— Model Context Protocol 生态与协议设计<br>Protocol design and the Model Context Protocol ecosystem
-- **Memory** —— 长期记忆、实体与时间感知检索、上下文预算<br>Long-term memory, entity- and time-aware retrieval, context budgets
-- **Reliability** —— 发布、告警与运行证据的关联及可追溯诊断<br>Evidence-linked incident diagnosis across releases, alerts, and runtime signals
-- **Agent UX** —— 有边界、可审计、可组合的工具与工作流<br>Bounded, auditable, composable tools and workflows
+**[Lokvyn](https://github.com/sunerien/lokvyn)**<br>
+在 Mac 上比较和下载 Ollama 模型，直接与本地模型对话。<br>
+Compare and download Ollama models, then chat with them locally on your Mac.
+
+**[Sight MCP](https://github.com/sunerien/sight-mcp)**<br>
+让纯文本 Agent 借助视觉模型读懂截图，同时限制它能读取的文件。<br>
+Give text-only agents a way to analyze screenshots while limiting which files they can read.
 
 <img alt="" width="430" height="1" src="https://raw.githubusercontent.com/sunerien/sunerien/main/assets/spacer.png">
 
 </td>
 <td valign="top" width="50%">
 
-### 🛠️ 工程偏好 · Engineering Principles
+### 🛠️ 开发与写作 · Development & Writing
 
-- 先明确数据、权限与失败边界，再扩展能力<br>Define data, permission, and failure boundaries before expanding capabilities
-- 让检索与诊断保留来源、时间和决策依据<br>Keep provenance, timestamps, and decision context in retrieval and diagnosis
-- 优先选择可复现、可观测、可恢复的实现<br>Favor reproducible, observable, and recoverable implementations
-- 设计文档先行，测试与实现同行，自动化服务于真实工作流<br>Design in the open; let tests evolve alongside implementation
+**[Fencel](https://github.com/sunerien/fencel)**<br>
+在 Mac 上管理 Linux 沙箱，用 Docker 运行命令，复制文件回本机前先预览。<br>
+Manage Linux sandboxes on macOS, run commands with Docker, and review files before copying them back.
+
+**[Universal Markdown Editor](https://github.com/sunerien/universal-markdown-editor)**<br>
+在 WordPress 里用 Markdown 写文章，保留源稿，发布标准 HTML。<br>
+Write WordPress posts in Markdown, keep the source, and publish standard HTML.
 
 <img alt="" width="430" height="1" src="https://raw.githubusercontent.com/sunerien/sunerien/main/assets/spacer.png">
 
